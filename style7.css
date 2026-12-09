@@ -156,11 +156,14 @@ body {
 #top_cont #middle {
   width: 30%;
   height: 100%;
-  background-image: url("./images.png/pp1.jpeg");
+  background-image: url("./images.png/pp1.jpg");
   background-size: cover;
   object-fit: cover;
   background-position: center 65%;
   border-radius: 0 0 150px 150px;
+  border-left: 5px solid #ade63c;
+border-right: 5px solid #ade63c;
+border-bottom: 5px solid #ade63c;
 }
 #top_cont #right {
   display: flex;
