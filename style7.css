@@ -627,3 +627,286 @@ form ::placeholder {
   font-weight: 700;
   transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
 }
+
+
+/* ============================= */
+/*       MOBILE RESPONSIVE       */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+  html, body {
+    width: 100%;
+    height: auto;
+  }
+
+  #main {
+    width: 100%;
+    height: auto;
+  }
+
+  /* NAVBAR */
+  #section1 #navbar {
+    padding: 0 20px;
+    height: 65px;
+  }
+
+  #navbar #logo h1 {
+    font-size: 18px;
+  }
+
+  #navbar #menu_btn {
+    width: 100px;
+  }
+
+  #menu_btn a {
+    font-size: 14px;
+  }
+
+  /* SECTION 1 */
+  #section1,
+  #section1 #main_content {
+    height: auto;
+  }
+
+  #main_content #top_cont {
+    flex-direction: column;
+    padding: 80px 20px 20px;
+    height: auto;
+    gap: 30px;
+  }
+
+  #top_cont #left {
+    width: 100%;
+    height: auto;
+    padding-bottom: 0;
+  }
+
+  #left #title,
+  #left #title1 {
+    font-size: 36px;
+  }
+
+  #left #hey_txt {
+    font-size: 22px;
+  }
+
+  #left #decription {
+    font-size: 14px;
+  }
+
+  #top_cont #middle {
+    width: 100%;
+    height: 350px;
+    border-radius: 0 0 80px 80px;
+  }
+
+  #top_cont #right {
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    padding-bottom: 10px;
+  }
+
+  #top_cont #right #about {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  #about .details {
+    text-align: center;
+  }
+
+  #about .details h1 {
+    font-size: 24px;
+  }
+
+  #main_content #bottom_cont {
+    flex-wrap: wrap;
+    padding: 30px 20px;
+    height: auto;
+    gap: 25px;
+  }
+
+  #bottom_cont .cards {
+    width: 45%;
+  }
+
+  #bottom_cont .cards h1 {
+    font-size: 19px;
+  }
+
+  #bottom_cont .cards p {
+    font-size: 14px;
+  }
+
+  /* SECTION 2 */
+  #main #section2 {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  #section2 #trust {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  #section2 #trust h1 {
+    font-size: 28px;
+  }
+
+  #section2 #brands {
+    height: auto;
+  }
+
+  #brands #top,
+  #brands #bottom {
+    flex-wrap: wrap;
+  }
+
+  #brands .companies {
+    width: 50%;
+    height: 75px;
+    border-bottom: 1px solid white;
+  }
+
+  .companies i {
+    font-size: 22px;
+  }
+
+  .companies h1 {
+    font-size: 15px;
+  }
+
+  /* SECTION 3 */
+  #main #section3 {
+    padding: 50px 20px;
+    gap: 50px;
+  }
+
+  #section3 .projects,
+  #section3 #proj_2 {
+    flex-direction: column;
+    gap: 25px;
+    height: auto;
+  }
+
+  #section3 .projects #image1,
+  #section3 .projects #image2 {
+    width: 100%;
+    min-height: 230px;
+  }
+
+  #section3 .projects .text {
+    width: 100%;
+  }
+
+  .text h1 {
+    font-size: 28px;
+  }
+
+  .text p {
+    font-size: 15px;
+  }
+
+  /* SECTION 4 */
+  #section4 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 60px 20px;
+    height: auto;
+  }
+
+  #section4 #heading_text,
+  #section4 #texts {
+    width: 100%;
+  }
+
+  #section4 #heading_text {
+    font-size: 20px;
+  }
+
+  #section4 #texts {
+    font-size: 16px;
+  }
+
+  /* SECTION 5 */
+  #section5 {
+    flex-direction: column;
+    padding: 50px 20px;
+    height: auto;
+    gap: 40px;
+  }
+
+  #section5 #form_txt,
+  #section5 #user_form {
+    width: 100%;
+    height: auto;
+  }
+
+  #form_txt h1 {
+    font-size: 36px;
+  }
+
+  #form_txt p {
+    font-size: 16px;
+  }
+
+  #form_txt #form_img img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  #section5 #user_form form {
+    width: 100%;
+  }
+
+  form label {
+    font-size: 20px;
+  }
+
+  /* SECTION 6 */
+  #main #section6 {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  #section6 #part {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  #section6 #part h1 {
+    font-size: 35px;
+  }
+
+  #section6 #sec6_img {
+    height: 250px;
+    border-radius: 25px;
+  }
+
+  #section6 #part2 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #section6 #part2 h1 {
+    font-size: 23px;
+  }
+
+  #section6 #copywrite {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  #part2 #copywrite h1 {
+    font-size: 14px;
+  }
+}
+
